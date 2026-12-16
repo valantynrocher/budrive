@@ -2,15 +2,51 @@
   "name": "budrive",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@10.17.1",
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": "24.x",
+    "pnpm": "10.x"
+  },
   "scripts": {
-    "dev": "turbo run dev",
-    "build": "turbo run build",
-    "lint": "turbo run lint",
-    "typecheck": "turbo run typecheck",
-    "clean": "turbo run clean"
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "biome check --error-on-warnings",
+    "format": "biome check --write",
+    "typecheck": "tsc --noEmit",
+    "architecture": "node scripts/check-architecture.mjs",
+    "test": "vitest run",
+    "check": "pnpm lint && pnpm typecheck && pnpm architecture && pnpm test",
+    "verify:export": "node scripts/verify-export.mjs",
+    "preview": "wrangler pages dev out --ip 127.0.0.1 --compatibility-date 2026-12-10"
   },
   "dependencies": {
-    "turbo": "^2.5.8"
+    "@fontsource-variable/geist": "5.3.1",
+    "clsx": "2.1.1",
+    "lucide-react": "1.93.0",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "3.7.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@tailwindcss/postcss": "4.3.5",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "jsdom": "31.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "wrangler": "4.174.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "source-map-js@<1.2.2": "1.2.2"
+    }
   }
 }
