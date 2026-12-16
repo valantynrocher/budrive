@@ -12,7 +12,7 @@ Un montant déclaré est exact ou estimé. Inconnu signifie manquant. Non applic
 - Une acquisition le jour même permet de présenter les dépenses cumulées et la dépréciation disponibles. Les moyennes nécessitent au moins un jour. Une acquisition très récente rend les moyennes particulièrement sensibles aux frais ponctuels.
 - Saisie en centimes entiers. Conserver les fractions intermédiaires et arrondir chaque total affiché au centime le plus proche, avec les demis éloignés de zéro. Annualiser le résultat non arrondi. Les arrondis des lignes peuvent différer de l’arrondi du total.
 - Pour disposer d’un coût global, il faut une date valide et deux valeurs de véhicule déclarées. Sans dépréciation calculable, le résultat agrégé porte uniquement sur les dépenses connues. Si des dépenses manquent alors que la dépréciation est disponible, le résultat est un sous-total. Aucune valeur n’est inventée.
-- Les dates futures, les montants négatifs et une précision supérieure à deux décimales sont rejetés. Les limites de saisie servent à garder des calculs sûrs.
+- Les dates futures, les montants négatifs, les montants supérieurs à 100 millions d’euros et une précision supérieure à deux décimales sont rejetés. Cette borne garantit un affichage précis au centime, y compris pour les moyennes d’une période très courte.
 
 ## Exemple synthétique
 

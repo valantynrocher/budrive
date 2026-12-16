@@ -18,7 +18,7 @@
     "test": "vitest run",
     "check": "pnpm lint && pnpm typecheck && pnpm architecture && pnpm test",
     "verify:export": "node scripts/verify-export.mjs",
-    "preview": "node scripts/preview.mjs"
+    "preview": "wrangler pages dev out --ip 127.0.0.1 --compatibility-date 2026-12-10"
   },
   "dependencies": {
     "@fontsource-variable/geist": "5.3.1",
@@ -43,5 +43,10 @@
     "typescript": "5.9.3",
     "vitest": "5.1.2",
     "wrangler": "4.174.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "source-map-js@<1.2.2": "1.2.2"
+    }
   }
 }

@@ -6,6 +6,7 @@
       "!!.next",
       "!!out",
       "!!coverage",
+      "!!.wrangler",
       "!next-env.d.ts",
       "!pnpm-lock.yaml"
     ]
