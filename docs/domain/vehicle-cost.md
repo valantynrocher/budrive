@@ -8,7 +8,7 @@ Un montant déclaré est exact ou estimé. Inconnu signifie manquant. Non applic
 
 ## Conventions déléguées
 
-- Dates civiles locales comparées à une date de référence explicite. Durée en jours civils réels, divisée par 30,436875 (365,2425 / 12) pour obtenir des mois fractionnaires.
+- Dates civiles locales comparées à une date de référence explicite. Compter les anniversaires mensuels, avec le dernier jour du mois si nécessaire, puis ajouter les jours écoulés divisés par les jours entre les deux anniversaires encadrants. Du 31 janvier au 29 février 2024 : un mois. Du 31 janvier au 1er mars 2025 : 1 + 1/31 mois.
 - Une acquisition le jour même permet de présenter les dépenses cumulées et la dépréciation disponibles. Les moyennes nécessitent au moins un jour. Une acquisition très récente rend les moyennes particulièrement sensibles aux frais ponctuels.
 - Saisie en centimes entiers. Conserver les fractions intermédiaires et arrondir chaque total affiché au centime le plus proche, avec les demis éloignés de zéro. Annualiser le résultat non arrondi. Les arrondis des lignes peuvent différer de l’arrondi du total.
 - Pour disposer d’un coût global, il faut une date valide et deux valeurs de véhicule déclarées. Sans dépréciation calculable, le résultat agrégé porte uniquement sur les dépenses connues. Si des dépenses manquent alors que la dépréciation est disponible, le résultat est un sous-total. Aucune valeur n’est inventée.
@@ -16,4 +16,4 @@ Un montant déclaré est exact ou estimé. Inconnu signifie manquant. Non applic
 
 ## Exemple synthétique
 
-Sur exactement 60 mois, un achat à 12 000 €, une valeur actuelle à 5 000 € et 45 € d’assurance mensuelle donnent 7 000 € de dépréciation, 2 700 € d’assurance et 9 700 € de cumul, soit 161,67 €/mois et 1 940 €/an. Avec des dates réelles, les jours intercalaires peuvent légèrement modifier le cumul et les moyennes. Dépenses restantes inconnues : les mêmes chiffres constituent uniquement un sous-total.
+Sur exactement 60 mois, un achat à 12 000 €, une valeur actuelle à 5 000 € et 45 € d’assurance mensuelle donnent 7 000 € de dépréciation, 2 700 € d’assurance et 9 700 € de cumul, soit 161,67 €/mois et 1 940 €/an. Du 15 janvier 2021 au 15 janvier 2026, ces montants s’appliquent exactement selon la convention des anniversaires mensuels. Dépenses restantes inconnues : les mêmes chiffres constituent uniquement un sous-total.
